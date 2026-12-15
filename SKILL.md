@@ -85,3 +85,66 @@ The output is not just the final artefact. It is the artefact plus the evidence 
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
+
+## Numbers, honestly
+
+Real numbers for this skill, no invented statistics:
+
+- Method steps: 10. Skipping one is a named decision, not a shortcut.
+- Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
+- Cost of doing it: minutes of structure before the work starts.
+- Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
+- Pass bar: every checklist item done, or the skipped item named with a reason.
+
+Illustrative chart, effort against rework. This is a shape to think with, not measured data:
+
+```mermaid
+xychart-beta
+    title "Structure early vs rework late (illustrative)"
+    x-axis ["Skip steps", "Some steps", "Full method"]
+    y-axis "Relative cost" 0 --> 10
+    bar [9, 5, 2]
+```
+
+Plain rule: spend the small cost early, in the open, where it is cheap. Late fixes are private, rushed and expensive.
+
+## Quick start
+
+In one line: Hire people with evidence instead of gut feel.
+
+Start here: Role outcomes and must-have skills written before posting.
+
+You need before starting: the real request, the real audience or user, access to the place where the work lives, and permission for any step that sends, publishes, pays or deletes.
+
+You get at the end: the finished work, the evidence it was checked, the open risks named, and the next step with an owner.
+
+## Do and do not
+
+| Do | Do not |
+| --- | --- |
+| Follow the steps in order and keep evidence | Skip steps silently and hope |
+| Name uncertainty plainly | Invent facts, numbers or history |
+| Verify the live result | Trust a success screen or a memory |
+| Stop and ask when permission is missing | Push through irreversible steps |
+
+## Common mistakes
+
+- Culture fit means values in action, not similarity.
+- Never promise what the role is not.
+- Teach the reflex: outcomes written, work sample, scored fairly.
+
+## If it goes wrong
+
+Stop. Say what happened, what it affected, and what is still true. Fix the smallest cause first, verify again, and write the lesson into the checklist so the same failure cannot repeat quietly. Hiding a mistake costs more than the mistake.
+
+## Questions people ask
+
+**Is this overkill for small work?** For tiny reversible work, use the short version: first step, last check, done. For anything public, paid, sent in your name or hard to undo, use the full method.
+
+**What if a step cannot be done?** Name it, say why, and get a decision. A named gap is manageable. A hidden gap is a future incident.
+
+**How do I know it worked?** The finish checklist is complete and the live result matches the original request. Effort is not evidence.
+
+## Related skills
+
+Start with brief-first when the request is vague, think-first before acting, and verify-first before claiming anything is done. Then use the specialist skill for the task itself.
